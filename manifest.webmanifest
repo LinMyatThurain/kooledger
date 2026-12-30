@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "KooLedger — Shared Krungthai Tracker",
+  "short_name": "KooLedger",
+  "description": "Shared Krungthai Bank expense tracker & budget splitter for couples with SMS/e-Slip parsing and local or Cloud Excel sync.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0284C7",
+  "background_color": "#F3F6FA",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
